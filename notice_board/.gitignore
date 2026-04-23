@@ -1,0 +1,22 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+
+# Firebase secrets — NEVER commit these
+google-services.json
+GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Android signing
+*.jks
+*.keystore
+key.properties
+
+# IDE
+.idea/
+.vscode/
+*.log
